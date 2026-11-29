@@ -18,8 +18,8 @@ const CONFIG = {
 
   // SHORT FORM (vertical). First 3 show in the fanned cards, the rest show below.
   short: [
-    {id:"7JLihK78BBc", title:"Yoga bar"},
-    {id:"h50a4QUPdyk", title:"Rameshwaram"},
+    {id:"CQFdsR5lZu4", title:"Yoga Bar"},
+    {id:"y5qoRUTcsPc", title:"Rameshwaram cafe"},
   ],
 
   // LONG FORM (horizontal)
@@ -28,7 +28,7 @@ const CONFIG = {
     {id:"Jqk7eirTyvE", title:"Metro Media style"},
     {id:"QXMtWT4yKIY", title:"Podcast"},
     {id:"Ur1921ZbdpE", title:"IKEA"},
-    {id:"sel30CBW_nk", title:"lemmino style"},
+    {id:"unS8HgLn2V0", title:"LEMMiNO style"},
   ],
 
   // Shown as "In production" rows under long form. Delete lines when not needed.
